@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon</title>
+</head>
+<body>
+    <form id="capture-form" action="https://formspree.io/f/xdalkkql" method="POST">
+        <h2>Capture Pokemon</h2>
+
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+
+        <div>
+            <label for="types">Type:</label>
+            <input type="text" id="types" name="types" required>
+        </div>
+
+        <div>
+            <label for="isFavorite">Favorite:</label>
+            <input type="checkbox" id="favorite" name="favorite">
+        </div>
+
+        <button type="submit">Capture Pokemon!</button>
+    </form>
+    <h1>Pokemon!</h1>
+    <p id="error"></p>
+    <p id="success"></p>
+    <button id="discover-button">Find new pokemon</button>
+    <ul id="discovered-list"></ul>
+
+    <!-- Script -->
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
